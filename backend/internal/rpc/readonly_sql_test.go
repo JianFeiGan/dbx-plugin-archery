@@ -58,6 +58,11 @@ func TestValidateReadOnlySQLRejectsWrites(t *testing.T) {
 		{"SELECT 'unterminated", "unterminated string"},
 		{"SELECT 1 /* unterminated", "unterminated comment"},
 		{"SELECT 1--2; DROP TABLE t", "multi statement hidden after arithmetic"},
+		// 部分方言里 # 不是注释，不能被用来隐藏写语句。
+		{"SELECT 1 # ; DROP TABLE t", "hash cannot hide statements"},
+		{"SELECT 1 # DROP TABLE t", "hash cannot hide writes"},
+		// SELECT ... INTO 在部分方言会建表或写变量。
+		{"SELECT * INTO t2 FROM t", "select into"},
 	}
 	for _, tc := range cases {
 		if err := validateReadOnlySQL(tc.sql); err == nil {

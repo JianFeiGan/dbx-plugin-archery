@@ -34,7 +34,7 @@ var (
 		"install": {}, "uninstall": {}, "optimize": {}, "repair": {},
 		"check": {}, "checksum": {},
 		"begin": {}, "commit": {}, "rollback": {}, "savepoint": {}, "release": {},
-		"outfile": {}, "dumpfile": {},
+		"outfile": {}, "dumpfile": {}, "into": {},
 	}
 )
 
@@ -165,11 +165,6 @@ func stripSQLNoise(sql string) (string, error) {
 				return "", errors.New("SQL 标识符引号未闭合")
 			}
 		case c == '-' && i+1 < len(sql) && sql[i+1] == '-' && (i+2 >= len(sql) || isSQLSpace(sql[i+2])):
-			for i < len(sql) && sql[i] != '\n' {
-				i++
-			}
-			out.WriteByte(' ')
-		case c == '#':
 			for i < len(sql) && sql[i] != '\n' {
 				i++
 			}
