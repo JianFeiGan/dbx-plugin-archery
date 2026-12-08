@@ -9,7 +9,7 @@
 在 DBX 工作台内浏览 [Archery](https://github.com/hhyo/Archery) 实例资源、执行 SQL 查询、查看查询历史与表结构，并通过 MCP 工具供外部 AI 查询和审核 SQL 上线工单。
 
 - 插件 ID：`io.github.jianfeigan.archery`（本地 fork，与上游 `io.github.nixing178.archery` 并存）
-- 当前版本：`0.3.4`（安全加固与发布前清理：只读闸门、内网信息移除、模块路径更新）
+- 当前版本：`0.3.5`（安全加固与发布前清理：只读闸门、内网信息移除、模块路径更新）
 - 形态：Go Sidecar + Vue3 单文件控制台（视觉对齐 Archery 1.14 网页：Bootstrap 3 / SB Admin 2 的顶栏、侧栏与面板度量，CodeMirror 6 编辑器；面板圆角、表格表头、表单与页签度量全站统一）
 - 许可证：Apache-2.0（基于 [nixing178/dbx-plugin-archery](https://github.com/nixing178/dbx-plugin-archery)）
 

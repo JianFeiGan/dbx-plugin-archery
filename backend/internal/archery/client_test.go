@@ -19,7 +19,7 @@ func TestBuildBaseURL(t *testing.T) {
 		want     string
 	}{
 		{"https", "archery.example.com", 443, "", "https://archery.example.com:443"},
-		{"http", "10.0.0.5", 8080, "/archery/", "http://10.0.0.5:8080/archery"},
+		{"http", "192.0.2.5", 8080, "/archery/", "http://192.0.2.5:8080/archery"},
 		{"https", "archery.example.com", 0, "", "https://archery.example.com"},
 	}
 	for _, tc := range cases {
