@@ -17,7 +17,6 @@
   "source": "https://github.com/JianFeiGan/dbx-plugin-archery",
   "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
   "license": "Apache-2.0",
-  "mcpTools": true,
   "releaseNotes": "0.3.4: security hardening for the read-only SQL guard (# is no longer treated as a comment; SELECT ... INTO is blocked) and pre-release cleanup (internal endpoints/identifiers removed, Go module path now github.com/jianfeigan/dbx-plugin-archery). 0.3.3: adds the workbench SQL tuning page (SQLAdvisor index advice, SQLTuning analysis, EXPLAIN plan, slow query log search); 0.3.2: adds the slow_query_logs MCP tool for Archery slow query logs (read-only); 0.3.1 enabled MCP tools for the built-in AI agent by removing ai_tools=false; 0.3.0 added SQL release ticket tools (sql_workflows, sql_workflow_detail, workflow_todos) and a write-scoped sql_workflow_audit action.",
   "localizations": {
     "zh-CN": {
